@@ -67,10 +67,7 @@ export function picture(t) {
 }
 export function cleanProfile(v = {}) {
   return {
-    name:
-      String(v.name || 'Oyuncu')
-        .trim()
-        .slice(0, 12) || 'Oyuncu',
+    name: String(v.name || '').trim().slice(0, 12),
     num: Math.max(1, Math.min(99, Math.floor(v.num) || 10)),
     skin: skins[v.skin] ? +v.skin : 1,
     hair: hairs[v.hair] ? +v.hair : 0,
