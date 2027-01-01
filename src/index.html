@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title>Santra • Futbol Arenası</title><meta name="theme-color" content="#07111e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23dcff41' d='M12 3H40L35 12H7ZM6 15H34L29 24H1ZM5 27H27L22 36H0Z'/%3E%3C/svg%3E">
+<style>/*css*/</style>
+</head>
+<body>
+<canvas id="world"></canvas>
+<div id="intro"><b>SANTRA</b><span>Stadyum hazırlanıyor…</span></div>
+<div id="menu" hidden>
+ <header>
+  <button id="brand" data-do="home" aria-label="Santra ana menü"><svg viewBox="0 0 58 54"><path fill="currentColor" d="M14 3H58L52 14H8ZM6 18H44L50 24L44 35H33L36 29H0ZM8 39H42L36 50H2Z"/></svg>SANTRA</button>
+  <nav><button data-do="home" class="selected">Oyna</button><button data-do="teams">Takım tasarla</button><button data-do="profile">Futbolcum</button></nav>
+  <div class="icons"><button data-do="sound" title="Ses"></button><button data-do="screen" title="Tam ekran"></button><button data-do="settings" title="Ayarlar"></button></div>
+ </header>
+ <main id="panel"></main>
+ <footer><button data-do="help" id="help"></button><button id="ground" data-do="tour" title="Stadyumu gez"></button></footer>
+</div>
+<div id="tour" hidden><div class="tour-head"><span class="sub">SANTRA ARENA</span><h2>STADYUM <em>TURU</em></h2></div>
+ <button data-do="tourExit" class="close" aria-label="Menüye dön">✕</button>
+ <div class="tour-switch"><button data-do="tourCam:0" class="active">Panorama</button><button data-do="tourCam:1">Saha</button><button data-do="tourCam:2">Tribün</button></div></div>
+<div id="game" hidden>
+ <canvas id="hud"></canvas>
+ <div id="score"></div><button id="pause" title="Duraklat" data-do="pause"></button>
+ <div id="msg"></div><div id="power"><i></i></div>
+ <div id="hudHelp"><kbd>WASD</kbd> Hareket <kbd>Shift</kbd> Depar <kbd>E</kbd> Pas <kbd>C</kbd> Çalım <kbd>K</kbd> Şut <kbd>F</kbd> Topu izle</div><div id="touch"><div id="pad"><i></i></div><button data-touch="sprint">Koş</button><button data-touch="lob">Orta</button><button data-touch="pass">Pas</button><button data-touch="shot">Şut</button><button data-touch="follow">Takip</button><button data-touch="cut">Çalım</button></div>
+</div>
+<dialog id="popup"></dialog><div id="toast" role="status"></div>
+<audio id="crowd" src="#AUDIO#" loop preload="none"></audio>
+<script>/*js*/</script></body></html>
