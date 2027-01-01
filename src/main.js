@@ -67,7 +67,7 @@ let save = {}
 try {
   save = JSON.parse(localStorage.santra2 || '{}')
 } catch {}
-let profile = cleanProfile(save.profile || { name: 'Muaz', num: 10, skin: 2, hair: 0 }),
+let profile = cleanProfile({ num: 10, skin: 2, hair: 0, ...save.profile, name: '' }),
   clubs = save.clubs || teams.slice(0, 2).map((v) => ({ ...v }))
 let cfg = { side: 0, skill: 1, minutes: 5, size: 7, ...save.cfg }
 let settings = { quality: 1, sound: true, volume: 0.65, ...save.settings }
