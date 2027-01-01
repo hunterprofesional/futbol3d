@@ -309,7 +309,7 @@ function joinDialog(code = '') {
   modal(
     'ODAYA KATIL',
     field('Oda kodu', inp('code', code, 8)) +
-      field('Forma ismi', inp('guestName', profile.name === 'Muaz' ? 'Misafir' : profile.name, 12)) +
+      field('Forma ismi', inp('guestName', '', 12)) +
       choice('joinSide', ['Ev sahibi', 'Deplasman'], 1 - cfg.side) +
       action('connect', 'KATIL'),
   )
